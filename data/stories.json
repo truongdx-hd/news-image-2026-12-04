@@ -37,14 +37,13 @@
   "region": "Europe",
   "country": "Ukraine / Russia",
   "field": "war/security",
-  "headline": "Kyiv mourns, then missiles hit again",
-  "detail": "Kyiv held a day of mourning for victims of the 2-3 December strikes; Friday evening missiles killed at least two.",
+  "headline": "Russia launches drone and missile strikes on Kyiv",
+  "detail": "Russian attacks on Kyiv began Friday evening, with a drone hitting the city centre before ballistic missiles followed.",
   "number": "",
   "sources": [
-   "Al Jazeera",
-   "Sud.ua"
+   "Al Jazeera"
   ],
-  "url": "https://sud.ua/en/news/ukraine/379431-u-kyievi-4-hrudnia-oholosyly-den-zhaloby-za-zahyblymy-vnaslidok-rosiiskykh-atak",
+  "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
   "status": "reported",
   "visual": "City skyline at night with missile trails and air-raid searchlights",
   "date_note": "Attack began Friday evening 4 Dec and ran into 5 Dec; death toll reported 5 Dec is left out"

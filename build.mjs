@@ -208,7 +208,7 @@ ${win}
 ${onion(121, 98, 1.05)}${onion(104, 104, 0.75)}${onion(138, 104, 0.75)}${onion(184, 72, 0.8)}
 <text x="316" y="150" font-size="12" font-weight="800" letter-spacing="2" fill="#fff" text-anchor="end">KYIV</text>
 ${badgeNum(3)}
-<g fill="#ffd25a">${[0,1,2,3,4,5,6,7,8,9,10,11,12].map((i)=>`<rect x="${52+i*9}" y="143" width="3" height="9" fill="#f4efe4"/><ellipse cx="${53.5+i*9}" cy="140" rx="2" ry="3.5"/>`).join('')}</g></svg>`;
+</svg>`;
 }
 
 // card icons: 158 x 90
@@ -287,7 +287,7 @@ Object.assign(card, {
 const LEADS = [
   { rank: 1, art: artHormuz, title: 'US F-16 goes down near the Strait of Hormuz', text: 'An unmanned boat rescued the pilot. The cause is under investigation.', src: 'CBS News, Al Jazeera' },
   { rank: 2, art: artJobs, title: 'US economy unexpectedly loses 6,000 jobs', text: 'November figures missed forecasts of a gain; unemployment fell to 4.0%.', src: 'US Labor Dept data' },
-  { rank: 3, art: artKyiv, title: 'Kyiv mourns, then missiles hit again', text: 'Day of mourning for earlier strikes; Friday evening missiles killed at least 2, hurt 12.', src: 'Al Jazeera, city officials' },
+  { rank: 3, art: artKyiv, title: 'Russian drones and missiles strike Kyiv', text: 'Attack began Friday evening: a drone hit the centre, then ballistic missiles.', src: 'Al Jazeera' },
 ];
 const CARDS = [
   { rank: 4, title: 'Papua unrest toll reaches 62', text: 'Indonesian police: 54 of the dead were civilians', place: 'Indonesia' },
@@ -300,7 +300,7 @@ const CARDS = [
 const CARDS2 = [
   { rank: 13, title: "Yoon's sentence cut to 23 years", place: 'South Korea' },
   { rank: 14, title: 'John Bolton gets six months in prison', place: 'USA' },
-  { rank: 16, title: 'Sarov nuclear-centre blast kills 5', place: 'Russia' },
+  { rank: 16, title: 'Sarov nuclear-centre blast kills 5', place: 'Russia · 3 Dec' },
   { rank: 17, title: 'Mystery plane drops leaflets on Havana', place: 'Cuba' },
   { rank: 19, title: 'Austria lengthens army service', place: 'Austria' },
   { rank: 20, title: 'Sydney swelters: first big heatwave', place: 'Australia' },
@@ -334,7 +334,7 @@ const LIST = [
     [37, "India's central bank lifts key rate to 6.00%"],
     [18, 'Sara Duterte testifies at impeachment trial'],
     [23, 'Bangladesh hill ambush: 4 troops dead'],
-    [24, 'Myanmar rallies against UN court ruling'],
+    [24, 'Myanmar rallies against UN genocide ruling', 'ruling Nov'],
     [25, 'Hong Kong: life terms for Abby Choi murder'],
     [32, "Uzbek leader's daughter to head ruling party"],
   ]],
