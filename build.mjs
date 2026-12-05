@@ -208,7 +208,7 @@ ${win}
 ${onion(121, 98, 1.05)}${onion(104, 104, 0.75)}${onion(138, 104, 0.75)}${onion(184, 72, 0.8)}
 <text x="316" y="150" font-size="12" font-weight="800" letter-spacing="2" fill="#fff" text-anchor="end">KYIV</text>
 ${badgeNum(3)}
-<rect x="42" y="8" width="132" height="22" rx="4" fill="#fff"/><text x="108" y="23.5" text-anchor="middle" font-size="12" font-weight="800" letter-spacing=".8" fill="#1b1d22">DAY OF MOURNING</text></svg>`;
+<g fill="#ffd25a">${[0,1,2,3,4,5,6,7,8,9,10,11,12].map((i)=>`<rect x="${52+i*9}" y="143" width="3" height="9" fill="#f4efe4"/><ellipse cx="${53.5+i*9}" cy="140" rx="2" ry="3.5"/>`).join('')}</g></svg>`;
 }
 
 // card icons: 158 x 90
