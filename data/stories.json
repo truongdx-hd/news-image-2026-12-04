@@ -1,0 +1,554 @@
+[
+ {
+  "rank": 1,
+  "region": "Middle East",
+  "country": "US / Iran",
+  "field": "war/security",
+  "headline": "US F-16 goes down near Strait of Hormuz",
+  "detail": "A US F-16 went down near Hormuz and an unmanned boat rescued the pilot; the cause is under investigation.",
+  "number": "1 pilot rescued",
+  "sources": [
+   "CBS News",
+   "Al Jazeera"
+  ],
+  "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+  "status": "confirmed",
+  "visual": "Fighter jet, parachute and small drone boat on a narrow strait",
+  "date_note": "Jet went down Friday 4 Dec (CBS); Iran's friendly-fire claim came 5 Dec and is excluded"
+ },
+ {
+  "rank": 2,
+  "region": "Americas",
+  "country": "United States",
+  "field": "economy/markets",
+  "headline": "US economy unexpectedly loses jobs",
+  "detail": "The Labor Department reported 6,000 jobs lost in November against forecasts of a gain; unemployment fell to 4.0%.",
+  "number": "-6,000 jobs",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs",
+  "status": "official",
+  "visual": "Downward bar dipping below zero beside an empty office chair",
+  "date_note": "November jobs report released Friday 4 Dec"
+ },
+ {
+  "rank": 3,
+  "region": "Europe",
+  "country": "Ukraine / Russia",
+  "field": "war/security",
+  "headline": "Russia launches drone and missile strikes on Kyiv",
+  "detail": "Russian attacks on Kyiv began Friday evening, with a drone hitting the city centre before ballistic missiles followed.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv",
+  "status": "reported",
+  "visual": "City skyline at night with missile trails and air-raid searchlights",
+  "date_note": "Attack began Friday evening 4 Dec and ran into 5 Dec; death toll reported 5 Dec is left out"
+ },
+ {
+  "rank": 4,
+  "region": "Asia",
+  "country": "Indonesia",
+  "field": "war/security",
+  "headline": "Papua unrest death toll reaches 62",
+  "detail": "Indonesian police said at least 62 people, 54 of them civilians, were killed in this week's unrest in Papua.",
+  "number": "62 dead",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest",
+  "status": "official",
+  "visual": "Smoke over rooftops on a map outline of New Guinea",
+  "date_note": "Police announced the new toll on 4 Dec; unrest began 1 Dec"
+ },
+ {
+  "rank": 5,
+  "region": "Asia",
+  "country": "China",
+  "field": "disasters/climate",
+  "headline": "China highway tunnel fire kills 26",
+  "detail": "A truck fire in a Fujian expressway tunnel near Ningde killed 26 people, and the driver was arrested.",
+  "number": "26 dead",
+  "sources": [
+   "Al Jazeera (citing CCTV)"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/fire-breaks-out-in-chinese-traffic-tunnel-kills-26",
+  "status": "official",
+  "visual": "Tunnel mouth with dark smoke and a burning truck",
+  "date_note": "Fire broke out about 11:50 pm local on Friday 4 Dec; toll and arrest reported 5 Dec"
+ },
+ {
+  "rank": 6,
+  "region": "Europe",
+  "country": "France / UK",
+  "field": "war/security",
+  "headline": "Allies vow clampdown on Russia's shadow fleet",
+  "detail": "A Paris meeting of 40 nations led by France and the UK agreed to step up interceptions of Russian shadow-fleet tankers.",
+  "number": "40 nations",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
+  "status": "reported",
+  "visual": "Patrol boat shining a light on a grey oil tanker",
+  "date_note": "Summit held Friday 4 Dec"
+ },
+ {
+  "rank": 7,
+  "region": "Americas",
+  "country": "United States",
+  "field": "economy/markets",
+  "headline": "Chip stocks slide, Nasdaq drops",
+  "detail": "US stocks fell on Friday, with the Nasdaq down 2.3%, the S&P 500 down 1.3% and Nvidia down more than 7%.",
+  "number": "Nasdaq -2.3%",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+  "status": "reported",
+  "visual": "Microchip sliding down a red stock line",
+  "date_note": "Friday 4 Dec trading, as reported in the TSMC article; confirm these are closing figures"
+ },
+ {
+  "rank": 8,
+  "region": "Middle East",
+  "country": "Israel",
+  "field": "politics",
+  "headline": "Eisenkot says he is near a government without Netanyahu",
+  "detail": "Gadi Eisenkot rejected Netanyahu's concessions and hinted he was close to forming a government without him.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/eisenkots-party-insists-netanyahu-must-go-as-israeli-pm-offers-concessions",
+  "status": "claim",
+  "visual": "Two podiums with one chair between them and a ticking clock",
+  "date_note": "Statements and meeting with President Herzog on 4 Dec"
+ },
+ {
+  "rank": 9,
+  "region": "Middle East",
+  "country": "Lebanon",
+  "field": "war/security",
+  "headline": "Grenade attack wounds soldiers amid Beirut unrest",
+  "detail": "A grenade and gun attack injured three Lebanese soldiers near a Hezbollah protest by Beirut airport.",
+  "number": "3 soldiers hurt",
+  "sources": [
+   "Al Jazeera",
+   "Lebanese Army (statement)"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
+  "status": "official",
+  "visual": "Roadblock with burning tyre and army vehicle near a control tower",
+  "date_note": "Published Friday 4 Dec during Hezbollah's 'Friday of Rage'"
+ },
+ {
+  "rank": 10,
+  "region": "Middle East",
+  "country": "Gaza",
+  "field": "disasters/climate",
+  "headline": "UN urges aid access as storms flood Gaza",
+  "detail": "UN chief Antonio Guterres urged Israel to remove aid obstacles as storms and floods wrecked tents and killed children.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza",
+  "status": "official",
+  "visual": "Tents standing in floodwater under heavy rain",
+  "date_note": "UN and Board of Peace calls reported 4 Dec; storms began earlier in the week"
+ },
+ {
+  "rank": 11,
+  "region": "Africa",
+  "country": "Tunisia",
+  "field": "disasters/climate",
+  "headline": "Migrant boat sinks off Tunisia, 23 dead",
+  "detail": "At least 23 migrants, four of them children, died when their boat sank off Mahdia; at least 14 were rescued.",
+  "number": "23 dead",
+  "sources": [
+   "Al Jazeera (citing Tunisian prosecutor's office)"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia",
+  "status": "official",
+  "visual": "Capsized small boat on dark waves with a life ring",
+  "date_note": "Rescue and report on Friday 4 Dec"
+ },
+ {
+  "rank": 12,
+  "region": "Americas",
+  "country": "United States",
+  "field": "science/tech",
+  "headline": "TSMC adds $100bn to Arizona chip plans",
+  "detail": "TSMC announced an extra $100 billion for Arizona as Trump joined the groundbreaking of a new Phoenix chip campus.",
+  "number": "+$100bn",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
+  "status": "reported",
+  "visual": "Silicon wafer rising from desert with a shovel and cactus",
+  "date_note": "Groundbreaking and announcement on Friday 4 Dec"
+ },
+ {
+  "rank": 13,
+  "region": "Asia",
+  "country": "South Korea",
+  "field": "courts",
+  "headline": "Court cuts ex-president Yoon's drone sentence",
+  "detail": "The Seoul High Court cut former president Yoon Suk Yeol's term for drone flights into North Korea from 30 to 23 years.",
+  "number": "30 to 23 years",
+  "sources": [
+   "AFP (France 24)",
+   "Al Jazeera"
+  ],
+  "url": "https://www.france24.com/en/live-news/20261204-south-korea-cuts-ex-president-s-jail-term-for-drone-flights-to-north-1",
+  "status": "confirmed",
+  "visual": "Gavel beside a small drone and prison bars",
+  "date_note": "Ruling delivered Friday 4 Dec"
+ },
+ {
+  "rank": 14,
+  "region": "Americas",
+  "country": "United States",
+  "field": "courts",
+  "headline": "John Bolton sentenced to six months",
+  "detail": "Former US national security adviser John Bolton was sentenced to six months in prison over classified information.",
+  "number": "6 months",
+  "sources": [
+   "Al Jazeera",
+   "AFP / Politico (via Wikipedia)"
+  ],
+  "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison",
+  "status": "confirmed",
+  "visual": "Folder stamped secret next to a gavel",
+  "date_note": "Sentenced 4 Dec"
+ },
+ {
+  "rank": 15,
+  "region": "Europe",
+  "country": "Russia / UK / France",
+  "field": "politics",
+  "headline": "Russia summons envoys over disputed leaders' call",
+  "detail": "Moscow summoned the UK and French ambassadors over an alleged leaders' call that London and Paris say is fake.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know",
+  "status": "confirmed",
+  "visual": "Telephone handset with a cracked, glitching speech bubble",
+  "date_note": "Summonses reported 4 Dec; the transcript appeared 1 Dec. The call itself is Russia's unproven claim"
+ },
+ {
+  "rank": 16,
+  "region": "Europe",
+  "country": "Russia",
+  "field": "disasters/climate",
+  "headline": "Blast at Russian nuclear research centre kills 5",
+  "detail": "A gunpowder-charge detonation at the Sarov nuclear research institute killed five workers; Rosatom reported no public risk.",
+  "number": "5 dead",
+  "sources": [
+   "NBC News",
+   "Al Jazeera"
+  ],
+  "url": "https://www.nbcnews.com/world/russia/russian-nuclear-research-center-sarov-nizhny-novgorod-emergency-fire-rcna612771",
+  "status": "confirmed",
+  "visual": "Fenced research building with a smoke plume",
+  "date_note": "Blast was Thursday night 3 Dec; included because it was first reported 4 Dec (check)"
+ },
+ {
+  "rank": 17,
+  "region": "Americas",
+  "country": "Cuba",
+  "field": "politics",
+  "headline": "Mystery plane drops leaflets over Havana",
+  "detail": "A low-flying plane dropped leaflets calling for free elections over Havana, and Cuba condemned the airspace violation.",
+  "number": "",
+  "sources": [
+   "Al Jazeera",
+   "AP (via Wikipedia)"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/jet-drops-leaflets-over-havana-that-call-for-free-elections-in-cuba",
+  "status": "confirmed",
+  "visual": "Small plane scattering paper leaflets over colourful old buildings",
+  "date_note": "Incident on Friday 4 Dec"
+ },
+ {
+  "rank": 18,
+  "region": "Asia",
+  "country": "Philippines",
+  "field": "politics",
+  "headline": "Sara Duterte testifies at impeachment trial",
+  "detail": "Vice President Sara Duterte testified for the first time at her Senate trial, calling it persecution and denying hidden wealth.",
+  "number": "$13m alleged",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/philippine-vp-duterte-blasts-persecution-at-impeachment-trial",
+  "status": "reported",
+  "visual": "Witness stand with microphone and balance scales",
+  "date_note": "Testimony on 4 Dec"
+ },
+ {
+  "rank": 19,
+  "region": "Europe",
+  "country": "Austria",
+  "field": "war/security",
+  "headline": "Austria to lengthen military service to 9 months",
+  "detail": "Austria will extend men's compulsory military service from six to nine months from January 2027, citing Russia's threat.",
+  "number": "6 to 9 months",
+  "sources": [
+   "Reuters (via Wikipedia)"
+  ],
+  "url": "https://www.reuters.com/world/austria-extend-compulsory-military-service-nine-months-2026-12-04/",
+  "status": "reported",
+  "visual": "Calendar with nine blocks beside a soldier's helmet",
+  "date_note": "Reuters item dated 4 Dec, seen only via Wikipedia summary; plan was agreed in July, so confirm the 4 Dec step"
+ },
+ {
+  "rank": 20,
+  "region": "Oceania",
+  "country": "Australia",
+  "field": "disasters/climate",
+  "headline": "Sydney bakes in first big heatwave of fire season",
+  "detail": "Sydney was forecast to hit 39C and total fire bans covered Greater Sydney as the first major summer heatwave struck.",
+  "number": "39C forecast",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season",
+  "status": "official",
+  "visual": "Blazing sun over Sydney Opera House and a fire danger gauge",
+  "date_note": "Heat and fire bans on Friday 4 Dec"
+ },
+ {
+  "rank": 21,
+  "region": "Americas",
+  "country": "Brazil",
+  "field": "courts",
+  "headline": "Brazil justices near ruling that may aid Bolsonaro",
+  "detail": "Five of ten Supreme Court justices backed a law that could cut Jair Bolsonaro's sentence, one short of a majority.",
+  "number": "5 of 10 votes",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/brazil-supreme-court-weighs-law-that-could-reduce-jair-bolsonaros-sentence",
+  "status": "reported",
+  "visual": "Row of ten judges' chairs with five lit",
+  "date_note": "Votes cast Friday 4 Dec; reported 5 Dec; online session runs to 15 Dec"
+ },
+ {
+  "rank": 22,
+  "region": "Americas",
+  "country": "United States",
+  "field": "science/tech",
+  "headline": "Lawmakers release Nvidia chief's closed testimony",
+  "detail": "A transcript summary of over 250 pages from Nvidia CEO Jensen Huang's closed-door testimony was released.",
+  "number": "250+ pages",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released",
+  "status": "reported",
+  "visual": "Stack of documents with a chip and question marks",
+  "date_note": "Transcript released Friday 4 Dec; reported 5 Dec"
+ },
+ {
+  "rank": 23,
+  "region": "Asia",
+  "country": "Bangladesh",
+  "field": "war/security",
+  "headline": "Troops found dead after Bangladesh hill ambush",
+  "detail": "Three border guards were found dead after an ambush in Bandarban that also killed a soldier; three men remain missing.",
+  "number": "4 dead",
+  "sources": [
+   "Prothom Alo"
+  ],
+  "url": "https://en.prothomalo.com/amp/story/bangladesh/ayp7atl1j7",
+  "status": "reported",
+  "visual": "Forested hills with a patrol path and warning marker",
+  "date_note": "Ambush was 3 Dec; new development 4 Dec: three bodies found that morning"
+ },
+ {
+  "rank": 24,
+  "region": "Asia",
+  "country": "Myanmar",
+  "field": "politics",
+  "headline": "Nationalists protest UN court's genocide ruling",
+  "detail": "Hundreds marched in Yangon and Mandalay against the International Court of Justice ruling on the Rohingya genocide.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/nationalist-protesters-in-myanmar-rally-against-un-courts-genocide-ruling",
+  "status": "reported",
+  "visual": "Marching crowd with blank banners before a pagoda",
+  "date_note": "Marches on Friday 4 Dec; the ICJ ruling itself was in November"
+ },
+ {
+  "rank": 25,
+  "region": "Asia",
+  "country": "Hong Kong",
+  "field": "courts",
+  "headline": "Three get life for murder of model Abby Choi",
+  "detail": "A Hong Kong court sentenced Abby Choi's ex-husband, his father and his brother to life in prison for her 2023 murder.",
+  "number": "3 life terms",
+  "sources": [
+   "AFP (France 24)",
+   "Al Jazeera"
+  ],
+  "url": "https://www.france24.com/en/live-news/20261204-three-sentenced-to-life-for-murder-dismemberment-of-hong-kong-model",
+  "status": "confirmed",
+  "visual": "Courthouse columns with scales of justice",
+  "date_note": "Convictions and sentences reported 4 Dec"
+ },
+ {
+  "rank": 26,
+  "region": "Europe",
+  "country": "Switzerland / EU",
+  "field": "economy/markets",
+  "headline": "Lagarde picked to chair World Economic Forum",
+  "detail": "The World Economic Forum chose outgoing European Central Bank President Christine Lagarde as its next chair.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum",
+  "status": "official",
+  "visual": "Mountain town with a globe and an empty chair",
+  "date_note": "Announced 4 Dec; subject to ECB approvals"
+ },
+ {
+  "rank": 27,
+  "region": "Americas",
+  "country": "United States",
+  "field": "politics",
+  "headline": "Trump taps UN envoy Waltz as press secretary",
+  "detail": "Trump announced late Friday that UN ambassador Mike Waltz will become White House press secretary.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary",
+  "status": "official",
+  "visual": "White House briefing podium with microphones",
+  "date_note": "Posted by Trump late Friday 4 Dec; reported 5 Dec"
+ },
+ {
+  "rank": 28,
+  "region": "Americas",
+  "country": "United States",
+  "field": "courts",
+  "headline": "White House reveals 60-plus pardons and commutations",
+  "detail": "The White House released the names of more than 60 people granted clemency, including a posthumous Billie Holiday pardon.",
+  "number": "60+",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday",
+  "status": "official",
+  "visual": "Signed document beside a vintage microphone and white flower",
+  "date_note": "Signed Wednesday 2 Dec; new development: names released Friday 4 Dec"
+ },
+ {
+  "rank": 29,
+  "region": "Americas",
+  "country": "United States",
+  "field": "health",
+  "headline": "Nearly 30 million Americans uninsured, CDC finds",
+  "detail": "CDC data show an estimated 29.8 million Americans, about 8.8%, had no health insurance in 2026.",
+  "number": "29.8 million",
+  "sources": [
+   "Al Jazeera (citing CDC)"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/nearly-30-million-americans-are-without-health-insurance-in-2026-cdc",
+  "status": "official",
+  "visual": "Row of figures, some outside a medical-cross umbrella",
+  "date_note": "Reported 4 Dec; CDC release day not verified"
+ },
+ {
+  "rank": 30,
+  "region": "Americas",
+  "country": "United States",
+  "field": "courts",
+  "headline": "ICE officer shoots man in San Antonio",
+  "detail": "A man was critically injured when an ICE officer shot him outside a San Antonio shopping mall.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/5/man-in-hospital-after-being-shot-by-ice-officer-in-texas",
+  "status": "reported",
+  "visual": "Parking lot with police tape and flashing lights",
+  "date_note": "Shooting on Friday 4 Dec; reported 5 Dec"
+ },
+ {
+  "rank": 31,
+  "region": "Americas",
+  "country": "Colombia",
+  "field": "war/security",
+  "headline": "Colombia arrests three over media bombings",
+  "detail": "Police arrested three alleged ex-FARC members over bombings of RCN and Caracol Radio offices in Cali.",
+  "number": "3 arrests",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/colombia-arrests-three-linked-to-bombing-attacks-on-media-outlets",
+  "status": "official",
+  "visual": "Radio tower with handcuffs",
+  "date_note": "Arrests reported 4 Dec"
+ },
+ {
+  "rank": 32,
+  "region": "Asia",
+  "country": "Uzbekistan",
+  "field": "politics",
+  "headline": "Uzbek president's daughter to lead ruling party",
+  "detail": "Saida Mirziyoyeva was elected leader of Uzbekistan's ruling party, which renamed itself the New Uzbekistan Party.",
+  "number": "",
+  "sources": [
+   "AFP/RFI (via Wikipedia)"
+  ],
+  "url": "https://www.rfi.fr/en/international-news/20261204-uzbek-president-s-daughter-elected-ruling-party-leader",
+  "status": "reported",
+  "visual": "Party podium with a rosette and Central Asian pattern",
+  "date_note": "AFP item dated 4 Dec, seen only via Wikipedia summary"
+ },
+ {
+  "rank": 33,
+  "region": "Africa",
+  "country": "South Africa",
+  "field": "culture/sport",
+  "headline": "Pretorius, 20, sets cricket century record",
+  "detail": "South Africa's Lhuan-dre Pretorius scored 124 against Bangladesh, becoming the youngest man with tons in all formats.",
+  "number": "124 runs",
+  "sources": [
+   "Al Jazeera",
+   "AFP (via Wikipedia)"
+  ],
+  "url": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats",
+  "status": "confirmed",
+  "visual": "Batter raising bat with a cricket ball arc",
+  "date_note": "Innings played Friday 4 Dec"
+ },
+ {
+  "rank": 34,
+  "region": "Middle East",
+  "country": "West Bank / Israel",
+  "field": "health",
+  "headline": "Rights groups report Palestinian prisoner death",
+  "detail": "Two prisoners' groups said detainee Bassem Omeir, 32, died in Israel's Negev Prison from medical neglect.",
+  "number": "",
+  "sources": [
+   "Al Jazeera"
+  ],
+  "url": "https://www.aljazeera.com/news/2026/12/4/palestinian-dies-of-medical-neglect-in-israeli-prison-rights-groups-say",
+  "status": "claim",
+  "visual": "Barred window with a medical cross",
+  "date_note": "News emerged 4 Dec; date of death undisclosed"
+ }
+]
