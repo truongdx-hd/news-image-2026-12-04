@@ -101,14 +101,15 @@
   "region": "Americas",
   "country": "United States",
   "field": "economy/markets",
-  "headline": "Chip stocks slide, Nasdaq drops",
-  "detail": "US stocks fell on Friday, with the Nasdaq down 2.3%, the S&P 500 down 1.3% and Nvidia down more than 7%.",
-  "number": "Nasdaq -2.3%",
+  "headline": "AI stocks sink from Seoul to Wall Street",
+  "detail": "South Korea's KOSPI closed about 5% lower after a report on OpenAI revenue; Nvidia fell more than 7%.",
+  "number": "KOSPI -5%",
   "sources": [
-   "Al Jazeera"
+   "Al Jazeera",
+   "KOSPI close reports"
   ],
   "url": "https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus",
-  "status": "reported",
+  "status": "confirmed",
   "visual": "Microchip sliding down a red stock line",
   "date_note": "Friday 4 Dec trading, as reported in the TSMC article; confirm these are closing figures"
  },
@@ -439,22 +440,6 @@
   "date_note": "Posted by Trump late Friday 4 Dec; reported 5 Dec"
  },
  {
-  "rank": 28,
-  "region": "Americas",
-  "country": "United States",
-  "field": "courts",
-  "headline": "White House reveals 60-plus pardons and commutations",
-  "detail": "The White House released the names of more than 60 people granted clemency, including a posthumous Billie Holiday pardon.",
-  "number": "60+",
-  "sources": [
-   "Al Jazeera"
-  ],
-  "url": "https://www.aljazeera.com/news/2026/12/5/why-has-trump-granted-a-posthumous-pardon-to-billie-holiday",
-  "status": "official",
-  "visual": "Signed document beside a vintage microphone and white flower",
-  "date_note": "Signed Wednesday 2 Dec; new development: names released Friday 4 Dec"
- },
- {
   "rank": 29,
   "region": "Americas",
   "country": "United States",
@@ -582,5 +567,38 @@
   "status": "reported",
   "visual": "",
   "date_note": "Listed for 4 Dec"
+ },
+ {
+  "rank": 37,
+  "region": "Asia",
+  "country": "India",
+  "field": "economy/markets",
+  "headline": "India's central bank raises repo rate to 6.00%",
+  "detail": "The Reserve Bank of India raised its repo rate by 50 basis points to 6.00%.",
+  "number": "+0.50 pt",
+  "sources": [
+   "Business Standard"
+  ],
+  "url": "https://www.business-standard.com/finance/news/rbi-mpc-december-2026-repo-rate-hike-inflation-growth-gdp-sanjay-malhotra-126120400168_1.html",
+  "status": "confirmed",
+  "visual": "",
+  "date_note": "Announced Friday 4 Dec"
+ },
+ {
+  "rank": 38,
+  "region": "Africa",
+  "country": "Madagascar",
+  "field": "courts",
+  "headline": "Madagascar seeks arrest of ex-president Rajoelina",
+  "detail": "An anti-corruption court issued international arrest warrants, announced on 4 December.",
+  "number": "",
+  "sources": [
+   "Reuters (via Internazionale)",
+   "TRT World"
+  ],
+  "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/madagascar-court-issues-international-warrant-for-ex-president",
+  "status": "official",
+  "visual": "",
+  "date_note": "Announced Friday 4 Dec"
  }
 ]

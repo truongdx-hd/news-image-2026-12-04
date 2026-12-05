@@ -68,8 +68,8 @@ const poly = (pts) => 'M' + pts.map(([a, b]) => `${px(a).toFixed(1)},${py(b).toF
 const LOC = {
   1:[56.3,26.5],2:[-77,38.9],3:[30.5,50.4],4:[138,-4],5:[119.5,26.7],6:[2.35,48.85],7:[-74,40.7],8:[35.2,31.8],9:[35.5,33.9],10:[34.4,31.4],
   11:[11,35.5],12:[-112,33.4],13:[127,37.5],14:[-77.5,38.5],15:[37.6,55.7],16:[43.3,54.9],17:[-82.4,23.1],18:[121,14.6],19:[16.4,48.2],20:[151.2,-33.9],
-  21:[-47.9,-15.8],22:[-76.5,39.3],23:[92.2,22.2],24:[96.2,16.8],25:[114.2,22.3],26:[6.1,46.2],27:[-77.2,38.6],28:[-76.8,39.1],29:[-84.4,33.7],30:[-98.5,29.4],
-  31:[-76.5,3.4],32:[69.2,41.3],34:[34.8,31],35:[36.3,33],36:[161,56.6],
+  21:[-47.9,-15.8],22:[-76.5,39.3],23:[92.2,22.2],24:[96.2,16.8],25:[114.2,22.3],26:[6.1,46.2],27:[-77.2,38.6],29:[-84.4,33.7],30:[-98.5,29.4],
+  31:[-76.5,3.4],32:[69.2,41.3],34:[34.8,31],35:[36.3,33],36:[161,56.6],37:[72.9,19],38:[47.5,-19],
 };
 const LEAD_RANKS = [1, 2, 3];
 function mapSvg() {
@@ -293,7 +293,7 @@ const CARDS = [
   { rank: 4, title: 'Papua unrest toll reaches 62', text: 'Indonesian police: 54 of the dead were civilians', place: 'Indonesia' },
   { rank: 5, title: 'Tunnel truck fire kills 26 in China', text: 'Fujian expressway, near midnight Friday', place: 'China' },
   { rank: 6, title: '40 nations vow shadow-fleet clampdown', text: 'Paris talks led by France and UK target Russian tankers', place: 'France' },
-  { rank: 7, title: 'Chip stocks slide on Wall Street', text: 'Nvidia fell more than 7% in Friday trading', place: 'USA' },
+  { rank: 7, title: 'AI stocks sink: Seoul index falls 5%', text: 'Nikkei −2.7%; Nvidia lost over 7% in New York', place: 'Asia, USA' },
   { rank: 10, title: 'Storms flood Gaza; UN urges aid access', text: 'Guterres asks Israel to remove aid obstacles', place: 'Gaza' },
   { rank: 11, title: 'Migrant boat sinks off Tunisia: 23 dead', text: 'Four children among the dead; 14 rescued', place: 'Tunisia' },
 ];
@@ -311,7 +311,6 @@ const LIST = [
     [21, 'Brazil: 5 of 10 judges back law aiding Bolsonaro'],
     [22, "Nvidia CEO's closed-door testimony released"],
     [27, 'Trump names UN envoy Waltz press secretary'],
-    [28, '60+ clemency names out', 'signed 2 Dec'],
     [29, 'CDC: 29.8m Americans lack health insurance'],
     [30, 'ICE officer shoots man in San Antonio'],
     [31, 'Colombia arrests 3 over Cali media bombings'],
@@ -328,9 +327,11 @@ const LIST = [
     [35, 'Israel says it killed 6 gunmen in south Syria'],
   ]],
   ['AFRICA', [
+    [38, 'Madagascar seeks arrest of ex-president Rajoelina'],
     [33, 'Cricket: S. Africa’s Pretorius, 20, hits record ton'],
   ]],
   ['ASIA & OCEANIA', [
+    [37, "India's central bank lifts key rate to 6.00%"],
     [18, 'Sara Duterte testifies at impeachment trial'],
     [23, 'Bangladesh hill ambush: 4 troops dead'],
     [24, 'Myanmar rallies against UN genocide ruling', 'ruling Nov'],
@@ -347,7 +348,7 @@ if (missing.length || new Set(used).size !== used.length) throw new Error('story
 const slice = (svg) => (svg.includes('preserveAspectRatio') ? svg : svg.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" '));
 const listItem = ([r, t, note]) => `<div class="it fit">${badge(r)}<span class="tx">${esc(t)}${note ? ` <i>(${esc(note)})</i>` : ''}</span></div>`;
 const group = ([name, items]) => `<div class="grp"><div class="gh">${name}</div>${items.map(listItem).join('')}</div>`;
-const cols = [[LIST[0]], [LIST[1], LIST[2], LIST[3]], [LIST[4]]];
+const cols = [[LIST[0]], [LIST[1], LIST[2]], [LIST[4], LIST[3]]];
 
 const html = `<!doctype html><html><head><meta charset="utf-8"><title>World news, Friday 4 December 2026</title><style>
 @font-face{font-family:"Impact";src:url(file:///mnt/c/Windows/Fonts/impact.ttf)}
@@ -386,7 +387,7 @@ html,body{width:1024px;height:1024px;overflow:hidden;background:#f3eee3;color:#1
 .gh{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#c8102e;border-bottom:1px solid #cbbfa8;padding-bottom:1px;margin:1px 0 1px}
 .it{display:flex;gap:6px;align-items:center;font-size:14px;line-height:19px;height:19.5px;white-space:nowrap;overflow:hidden}
 .it i{font-style:normal;color:#77706a;font-size:12px}
-.note{margin-top:8px;font-size:12px;line-height:16px;color:#4a4d52;border-top:1px solid #cbbfa8;padding-top:6px}
+.note{margin-top:5px;font-size:12px;line-height:16px;color:#4a4d52;border-top:1px solid #cbbfa8;padding-top:3px}
 </style></head><body>
 <div class="a" style="left:16px;top:10px;width:520px">
 <div class="day">FRIDAY</div>
@@ -400,7 +401,7 @@ html,body{width:1024px;height:1024px;overflow:hidden;background:#f3eee3;color:#1
 <div class="a cards">${CARDS.map((c) => `<div class="card">${slice(card[c.rank]())}<h3 class="fith">${esc(c.title)}</h3><p class="fith">${esc(c.text)}</p><div class="src">${badge(c.rank)}<span>${STATUS[S[c.rank].status].w} · ${esc(c.place)}</span></div></div>`).join('')}</div>
 <div class="a cards cards2">${CARDS2.map((c) => `<div class="card">${card[c.rank]()}<h3 class="fith">${esc(c.title)}</h3><div class="src">${badge(c.rank)}<span class="tx fit">${STATUS[S[c.rank].status].w} · ${esc(c.place)}</span></div></div>`).join('')}</div>
 <div class="a sec">ALSO ON FRIDAY 4 DECEMBER</div>
-<div class="a cols">${cols.map((c, i) => `<div class="col">${c.map(group).join('')}${i === 2 ? `<div class="note">Events of Friday 4 Dec (local time) or first reported that day; earlier dates in brackets. Sources: Al Jazeera, CBS, NBC, AFP, Reuters, RFI, Prothom Alo.</div>` : ''}</div>`).join('')}</div>
+<div class="a cols">${cols.map((c, i) => `<div class="col">${c.map(group).join('')}${i === 0 ? `<div class="note">Events of 4 Dec or first reported then. Sources: Al Jazeera, AFP, Reuters, CBS, NBC, Business Standard.</div>` : ''}</div>`).join('')}</div>
 <script>
 // shrink any text that would overflow its box (never clip)
 for (const el of document.querySelectorAll('.fit')) { let f = parseFloat(getComputedStyle(el).fontSize); while (el.scrollWidth > el.clientWidth + 1 && f > 9) { f -= 0.5; el.style.fontSize = f + 'px'; } if (f < parseFloat(getComputedStyle(el).fontSize) || el.style.fontSize) document.body.dataset.shrunk = (document.body.dataset.shrunk || '') + '|' + el.textContent.slice(0, 30) + '@' + f; }
