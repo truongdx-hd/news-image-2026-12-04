@@ -69,7 +69,7 @@ const LOC = {
   1:[56.3,26.5],2:[-77,38.9],3:[30.5,50.4],4:[138,-4],5:[119.5,26.7],6:[2.35,48.85],7:[-74,40.7],8:[35.2,31.8],9:[35.5,33.9],10:[34.4,31.4],
   11:[11,35.5],12:[-112,33.4],13:[127,37.5],14:[-77.5,38.5],15:[37.6,55.7],16:[43.3,54.9],17:[-82.4,23.1],18:[121,14.6],19:[16.4,48.2],20:[151.2,-33.9],
   21:[-47.9,-15.8],22:[-76.5,39.3],23:[92.2,22.2],24:[96.2,16.8],25:[114.2,22.3],26:[6.1,46.2],27:[-77.2,38.6],28:[-76.8,39.1],29:[-84.4,33.7],30:[-98.5,29.4],
-  31:[-76.5,3.4],32:[69.2,41.3],34:[34.8,31],
+  31:[-76.5,3.4],32:[69.2,41.3],34:[34.8,31],35:[36.3,33],36:[161,56.6],
 };
 const LEAD_RANKS = [1, 2, 3];
 function mapSvg() {
@@ -256,6 +256,33 @@ const card = {
 <circle cx="134" cy="64" r="10" fill="none" stroke="#ff7a00" stroke-width="6"/><circle cx="134" cy="64" r="10" fill="none" stroke="#fff" stroke-width="6" stroke-dasharray="7.85 7.85"/></svg>`,
 };
 
+// second card row
+const svgOpen = '<svg viewBox="0 0 158 90" preserveAspectRatio="xMidYMid slice">';
+Object.assign(card, {
+  13: () => `${svgOpen}<rect width="158" height="90" fill="#efe6d6"/>
+<g transform="rotate(-35 48 44)"><rect x="26" y="24" width="44" height="20" rx="4" fill="#7b4b22"/><rect x="44" y="44" width="8" height="38" rx="3" fill="#a86c32"/></g>
+<rect x="12" y="74" width="56" height="8" rx="3" fill="#5a3a1c"/>
+<text x="90" y="34" font-family="Impact" font-size="25" fill="#8a8378" text-decoration="line-through">30</text><text x="86" y="62" font-family="Impact" font-size="30" fill="#c8102e">&#8594;23</text><text x="150" y="78" text-anchor="end" font-size="11" font-weight="800" fill="#55504a">YEARS</text></svg>`,
+  16: () => `${svgOpen}<rect width="158" height="90" fill="#cdd6de"/><rect y="70" width="158" height="20" fill="#8b8f84"/>
+<rect x="26" y="40" width="70" height="30" fill="#6e7681"/><rect x="96" y="52" width="34" height="18" fill="#59616c"/>
+<g fill="#e9edf1">${[34, 48, 62, 76].map((x) => `<rect x="${x}" y="48" width="7" height="9"/>`).join('')}</g>
+<circle cx="86" cy="38" r="9" fill="#ff8a2a"/><g fill="#3a3a3a"><circle cx="90" cy="28" r="9"/><circle cx="100" cy="18" r="11"/><circle cx="115" cy="11" r="11"/></g>
+<path d="M0,70 H158" stroke="#4d5148" stroke-width="1.5" stroke-dasharray="3 5"/><text x="8" y="80" font-size="10.5" font-weight="800" fill="#fff" letter-spacing="1">SAROV</text></svg>`,
+  14: () => `${svgOpen}<rect width="158" height="90" fill="#d9d2c3"/><path d="M34,20 h34 l8,8 h48 v54 H34 Z" fill="#e8c77a" stroke="#9a7a30"/>
+<g transform="rotate(-9 80 54)"><rect x="44" y="44" width="74" height="20" fill="none" stroke="#c8102e" stroke-width="3"/><text x="81" y="59" text-anchor="middle" font-size="12.5" font-weight="800" fill="#c8102e">SECRET</text></g>
+<g fill="#2b2f36">${[132, 139, 146, 153].map((x) => `<rect x="${x}" y="14" width="3" height="66"/>`).join('')}</g></svg>`,
+  17: () => {
+    let l = '';
+    [[46, 34, 12], [64, 48, -20], [38, 54, 30], [80, 36, 8], [58, 62, -8], [96, 56, 24]].forEach(([x, y, a]) => { l += `<rect x="${x}" y="${y}" width="10" height="7" fill="#fff" stroke="#777" stroke-width=".6" transform="rotate(${a} ${x} ${y})"/>`; });
+    return `${svgOpen}<rect width="158" height="90" fill="#a9d3ea"/><path d="M84,22 L142,16 L148,10 L152,11 L149,22 L90,29 Z" fill="#59616c"/><path d="M108,22 L94,40 L103,40 L125,22 Z" fill="#454c56"/>${l}
+<g>${[[0, 66, '#e58f65'], [28, 72, '#f2c14e'], [54, 68, '#7fb069'], [84, 74, '#5fa8d3'], [112, 66, '#d96c75'], [138, 72, '#f2c14e']].map(([x, y, c]) => `<rect x="${x}" y="${y}" width="26" height="${90 - y}" fill="${c}"/>`).join('')}</g><text x="8" y="20" font-size="10.5" font-weight="800" fill="#1b4a66" letter-spacing="1">HAVANA</text></svg>`;
+  },
+  19: () => `${svgOpen}<rect width="158" height="90" fill="#dfe5d3"/><path d="M12,64 Q14,28 46,28 Q78,28 80,64 Z" fill="#5f6b3c"/><rect x="8" y="62" width="82" height="8" rx="4" fill="#4a5430"/>
+<text x="122" y="46" text-anchor="middle" font-family="Impact" font-size="30" fill="#c8102e">6&#8594;9</text><text x="122" y="66" text-anchor="middle" font-size="12" font-weight="800" fill="#33381f">MONTHS</text></svg>`,
+  20: () => `${svgOpen}<rect width="158" height="90" fill="#ffd9a0"/><circle cx="34" cy="30" r="17" fill="#f2711c"/><g stroke="#f2711c" stroke-width="3">${[0, 45, 90, 135, 180, 225, 270, 315].map((a) => `<line x1="34" y1="6" x2="34" y2="0" transform="rotate(${a} 34 30)"/>`).join('')}</g>
+<rect y="68" width="158" height="22" fill="#2a6f97"/><g fill="#fff" stroke="#9a8f7c"><path d="M62,68 Q68,40 90,68 Z"/><path d="M82,68 Q90,34 114,68 Z"/><path d="M106,68 Q114,46 134,68 Z"/></g><text x="150" y="32" text-anchor="end" font-family="Impact" font-size="28" fill="#a3210f">39&#176;C</text></svg>`,
+});
+
 // ---------- content ----------
 const LEADS = [
   { rank: 1, art: artHormuz, title: 'US F-16 goes down near the Strait of Hormuz', text: 'An unmanned boat rescued the pilot. The cause is under investigation.', src: 'CBS News, Al Jazeera' },
@@ -270,11 +297,17 @@ const CARDS = [
   { rank: 10, title: 'Storms flood Gaza; UN urges aid access', text: 'Guterres asks Israel to remove aid obstacles', place: 'Gaza' },
   { rank: 11, title: 'Migrant boat sinks off Tunisia: 23 dead', text: 'Four children among the dead; 14 rescued', place: 'Tunisia' },
 ];
+const CARDS2 = [
+  { rank: 13, title: "Yoon's sentence cut to 23 years", place: 'South Korea' },
+  { rank: 14, title: 'John Bolton gets six months in prison', place: 'USA' },
+  { rank: 16, title: 'Sarov nuclear-centre blast kills 5', place: 'Russia · 3 Dec' },
+  { rank: 17, title: 'Mystery plane drops leaflets on Havana', place: 'Cuba' },
+  { rank: 19, title: 'Austria lengthens army service', place: 'Austria' },
+  { rank: 20, title: 'Sydney swelters: first big heatwave', place: 'Australia' },
+];
 const LIST = [
   ['AMERICAS', [
     [12, 'TSMC adds $100bn to Arizona chip plans'],
-    [14, 'Ex-adviser John Bolton gets six months'],
-    [17, 'Plane drops free-election leaflets on Havana'],
     [21, 'Brazil: 5 of 10 judges back law aiding Bolsonaro'],
     [22, "Nvidia CEO's closed-door testimony released"],
     [27, 'Trump names UN envoy Waltz press secretary'],
@@ -285,34 +318,33 @@ const LIST = [
   ]],
   ['EUROPE', [
     [15, 'Russia summons UK, French envoys over call', 'call disputed'],
-    [16, 'Sarov nuclear-centre blast kills 5', 'night of 3 Dec'],
-    [19, 'Austria to lengthen army service to 9 months'],
     [26, "ECB's Lagarde to chair World Economic Forum"],
+    [36, 'Kamchatka: Shiveluch volcano erupts, 10 km ash'],
   ]],
   ['MIDDLE EAST', [
     [8, 'Eisenkot says he is near govt without Netanyahu'],
     [9, 'Grenade attack hurts 3 soldiers in Beirut'],
     [34, 'Groups: Palestinian detainee died of neglect'],
+    [35, 'Israel says it killed 6 gunmen in south Syria'],
   ]],
   ['AFRICA', [
     [33, 'Cricket: S. Africa’s Pretorius, 20, hits record ton'],
   ]],
   ['ASIA & OCEANIA', [
-    [13, "Seoul court cuts Yoon's term from 30 to 23 years"],
     [18, 'Sara Duterte testifies at impeachment trial'],
     [23, 'Bangladesh hill ambush: 4 troops dead'],
     [24, 'Myanmar rallies against UN genocide ruling', 'ruling Nov'],
     [25, 'Hong Kong: life terms for Abby Choi murder'],
     [32, "Uzbek leader's daughter to head ruling party"],
-    [20, 'Sydney heatwave: 39C forecast, fire bans'],
   ]],
 ];
 
 // sanity: every story used exactly once
-const used = [...LEADS, ...CARDS].map((x) => x.rank).concat(LIST.flatMap(([, items]) => items.map((i) => i[0])));
+const used = [...LEADS, ...CARDS, ...CARDS2].map((x) => x.rank).concat(LIST.flatMap(([, items]) => items.map((i) => i[0])));
 const missing = stories.map((s) => s.rank).filter((r) => !used.includes(r));
 if (missing.length || new Set(used).size !== used.length) throw new Error('story coverage problem: ' + missing);
 
+const slice = (svg) => (svg.includes('preserveAspectRatio') ? svg : svg.replace('<svg ', '<svg preserveAspectRatio="xMidYMid slice" '));
 const listItem = ([r, t, note]) => `<div class="it fit">${badge(r)}<span class="tx">${esc(t)}${note ? ` <i>(${esc(note)})</i>` : ''}</span></div>`;
 const group = ([name, items]) => `<div class="grp"><div class="gh">${name}</div>${items.map(listItem).join('')}</div>`;
 const cols = [[LIST[0]], [LIST[1], LIST[2], LIST[3]], [LIST[4]]];
@@ -329,39 +361,44 @@ html,body{width:1024px;height:1024px;overflow:hidden;background:#f3eee3;color:#1
 .sub{font-size:14.5px;font-weight:800;letter-spacing:1.6px;margin-top:2px;white-space:nowrap}
 .legend{display:flex;gap:12px;align-items:center;font-size:12.5px;margin-top:5px;color:#3a3d42;white-space:nowrap}
 .lg{display:inline-flex;align-items:center;gap:4px}
-.b{display:inline-flex;width:17px;height:17px;border-radius:4px;color:#fff;font-weight:800;font-size:11.5px;line-height:1;align-items:center;justify-content:center;flex:none}
+.b{display:inline-flex;width:16px;height:16px;border-radius:4px;color:#fff;font-weight:800;font-size:11.5px;line-height:1;align-items:center;justify-content:center;flex:none}
 .rule{left:16px;width:992px;height:3px;background:#1b1d22}
-.leads{left:16px;top:201px;width:992px;display:flex;gap:14px}
+.lead svg{height:146px!important}
+.leads{left:16px;top:199px;width:992px;display:flex;gap:14px}
 .lead{width:321px}
 .lead svg{display:block;width:321px;height:157px;border-radius:6px}
 .lead h2{font-size:21px;line-height:24px;font-weight:800;margin-top:7px;height:48px;letter-spacing:-.2px}
 .lead p{font-size:13px;line-height:17px;margin-top:3px;color:#33363b;height:34px}
 .src{display:flex;gap:6px;align-items:center;font-size:12px;color:#55595f;margin-top:4px;white-space:nowrap}
-.cards{left:16px;top:480px;width:992px;display:flex;gap:9px}
+.cards{left:16px;top:462px;width:992px;display:flex;gap:9px}
 .card{width:158px;background:#fffdf7;border:1px solid #d6cdbb;border-radius:6px;overflow:hidden;height:196px}
 .card svg{display:block;width:156px;height:89px}
 .card h3{font-size:14.5px;line-height:17.5px;font-weight:800;padding:6px 7px 0;height:41px}
 .card p{font-size:12px;line-height:15px;color:#3a3d42;padding:2px 7px 0;height:32px}
 .card .src{padding:0 7px;margin-top:6px;font-size:11.5px}
-.sec{left:16px;top:694px;width:992px;font-size:12.5px;font-weight:800;letter-spacing:2px;color:#1b1d22;display:flex;align-items:center;gap:10px}
+.card svg{height:72px}
+.card{height:172px}.card .src{margin-top:3px}
+.cards2{top:640px}.cards2 .card{height:139px}.cards2 svg{height:72px}.cards2 .src{margin-top:3px}.cards2 .tx{max-width:122px;overflow:hidden}
+.sec{left:16px;top:784px;width:992px;font-size:12.5px;font-weight:800;letter-spacing:2px;color:#1b1d22;display:flex;align-items:center;gap:10px}
 .sec:after{content:"";flex:1;height:2px;background:#1b1d22}
-.cols{left:16px;top:716px;width:992px;display:flex;gap:20px}
+.cols{left:16px;top:802px;width:992px;display:flex;gap:20px}
 .col{width:317px}
-.gh{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#c8102e;border-bottom:1px solid #cbbfa8;padding-bottom:1px;margin:6px 0 4px}
-.it{display:flex;gap:6px;align-items:center;font-size:14px;line-height:26px;height:27px;white-space:nowrap;overflow:hidden}
+.gh{font-size:12px;font-weight:800;letter-spacing:1.6px;color:#c8102e;border-bottom:1px solid #cbbfa8;padding-bottom:1px;margin:1px 0 1px}
+.it{display:flex;gap:6px;align-items:center;font-size:14px;line-height:19px;height:19.5px;white-space:nowrap;overflow:hidden}
 .it i{font-style:normal;color:#77706a;font-size:12px}
 .note{margin-top:8px;font-size:12px;line-height:16px;color:#4a4d52;border-top:1px solid #cbbfa8;padding-top:6px}
 </style></head><body>
 <div class="a" style="left:16px;top:10px;width:520px">
 <div class="day">FRIDAY</div>
 <div class="date fit">4 DECEMBER 2026</div>
-<div class="sub">WORLD NEWS IN ONE PICTURE · 34 STORIES</div>
+<div class="sub">WORLD NEWS IN ONE PICTURE · ${stories.length} STORIES · 6 CONTINENTS</div>
 <div class="legend">${['confirmed', 'official', 'reported', 'claim'].map(legendBadge).join('')}</div>
 </div>
 <div class="a" style="left:538px;top:12px">${mapSvg()}</div>
 <div class="a rule" style="top:192px"></div>
-<div class="a leads">${LEADS.map((l) => `<div class="lead">${l.art()}<h2 class="fith">${esc(l.title)}</h2><p class="fith">${esc(l.text)}</p><div class="src">${badge(l.rank)}<span>${STATUS[S[l.rank].status].w} · ${esc(l.src)}</span></div></div>`).join('')}</div>
-<div class="a cards">${CARDS.map((c) => `<div class="card">${card[c.rank]()}<h3 class="fith">${esc(c.title)}</h3><p class="fith">${esc(c.text)}</p><div class="src">${badge(c.rank)}<span>${STATUS[S[c.rank].status].w} · ${esc(c.place)}</span></div></div>`).join('')}</div>
+<div class="a leads">${LEADS.map((l) => `<div class="lead">${slice(l.art())}<h2 class="fith">${esc(l.title)}</h2><p class="fith">${esc(l.text)}</p><div class="src">${badge(l.rank)}<span>${STATUS[S[l.rank].status].w} · ${esc(l.src)}</span></div></div>`).join('')}</div>
+<div class="a cards">${CARDS.map((c) => `<div class="card">${slice(card[c.rank]())}<h3 class="fith">${esc(c.title)}</h3><p class="fith">${esc(c.text)}</p><div class="src">${badge(c.rank)}<span>${STATUS[S[c.rank].status].w} · ${esc(c.place)}</span></div></div>`).join('')}</div>
+<div class="a cards cards2">${CARDS2.map((c) => `<div class="card">${card[c.rank]()}<h3 class="fith">${esc(c.title)}</h3><div class="src">${badge(c.rank)}<span class="tx fit">${STATUS[S[c.rank].status].w} · ${esc(c.place)}</span></div></div>`).join('')}</div>
 <div class="a sec">ALSO ON FRIDAY 4 DECEMBER</div>
 <div class="a cols">${cols.map((c, i) => `<div class="col">${c.map(group).join('')}${i === 2 ? `<div class="note">Events of Friday 4 Dec (local time) or first reported that day; earlier dates in brackets. Sources: Al Jazeera, CBS, NBC, AFP, Reuters, RFI, Prothom Alo.</div>` : ''}</div>`).join('')}</div>
 <script>

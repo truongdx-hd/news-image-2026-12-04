@@ -550,5 +550,37 @@
   "status": "claim",
   "visual": "Barred window with a medical cross",
   "date_note": "News emerged 4 Dec; date of death undisclosed"
+ },
+ {
+  "rank": 35,
+  "region": "Middle East",
+  "country": "Syria / Israel",
+  "field": "war/security",
+  "headline": "Israel says it killed six gunmen in southern Syria",
+  "detail": "The Israeli military said it struck armed suspects in southern Syria.",
+  "number": "6 killed",
+  "sources": [
+   "Reuters (via Wikipedia)"
+  ],
+  "url": "https://www.reuters.com/world/middle-east/israeli-military-says-it-struck-armed-suspects-southern-syria-2026-12-04/",
+  "status": "claim",
+  "visual": "",
+  "date_note": "Listed for 4 Dec"
+ },
+ {
+  "rank": 36,
+  "region": "Europe",
+  "country": "Russia",
+  "field": "disasters/climate",
+  "headline": "Shiveluch volcano erupts in Kamchatka",
+  "detail": "An ash column of about 10 km was reported.",
+  "number": "10 km ash",
+  "sources": [
+   "Wikipedia current events"
+  ],
+  "url": "https://en.wikipedia.org/wiki/Portal:Current_events/2026_December_4",
+  "status": "reported",
+  "visual": "",
+  "date_note": "Listed for 4 Dec"
  }
 ]
